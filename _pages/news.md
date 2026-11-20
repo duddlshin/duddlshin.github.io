@@ -6,6 +6,7 @@ author_profile: true
 
 {% include base_path %}
 
+**November 2026** - Our [preprint](https://doi.org/10.48550/arXiv.2608.21549) is accepted for publication in Quarterly Journal of the Royal Meteorological Society. <br>
 **October 2026** - I gave a [seminar](https://calendar.mit.edu/event/immec-seminar-with-fan-liu-and-ethan-shin) at the MIT MechE iMMEC (Mechanics, Modeling, Experimentation, Computation) Seminar Series.<br>
 **August 2026** - New [preprint](https://doi.org/10.48550/arXiv.2608.21549) in ArXiv.<br>
 **April 2026** - New [preprint](https://doi.org/10.48550/arXiv.2604.19500) in ArXiv.<br>
